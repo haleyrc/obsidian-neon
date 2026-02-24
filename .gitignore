@@ -1,0 +1,12 @@
+# vscode
+.vscode
+
+# Intellij
+*.iml
+.idea
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store
+
+# Reference theme
+obsidian-sample-theme/

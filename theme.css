@@ -1,0 +1,66 @@
+/* Global Settings */
+
+table {
+  table-layout: auto;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Disable wrapping in Reading View */
+pre > code,
+code[class*="language-"] {
+  text-wrap-mode: nowrap;
+}
+
+/* Dark Theme */
+
+.theme-dark {
+  /* Theme Colors */
+  --green: #54ca91;
+  --pink: #ff5fff;
+  --orange: #ff5f00;
+  --light-orange: #f0c674;
+  --light-blue: #8599cc;
+  --bg: #22272e;
+  --fg: #a2a8ad;
+  --light: #d5d6d7;
+  --dark-blue: #58678c;
+  --gray: #626870;
+
+  /* Theme Variables */
+  --background-primary: var(--bg);
+  --bold-color: var(--light);
+  --font-interface-theme: "Spot Mono", "InconsolataGo Nerd Font Mono", "Monaco",
+    "Menlo", "Inconsolata", "Consolas", monospace;
+  --font-monospace-theme: "InconsolataGo Nerd Font Mono", "Inconsolata",
+    "Consolas", monospace;
+  --font-text-theme: "Roboto", "Arial", sans-serif;
+  --inline-title-color: var(--green);
+  --h1-color: var(--light-blue);
+  --h2-color: var(--dark-blue);
+  --link-color: var(--pink);
+  --link-unresolved-color: var(--orange);
+  --text-normal: var(--fg);
+
+  --code-white-space: pre;
+  --code-normal: var(--fg);
+  --code-comment: var(--dark-blue);
+  --code-function: var(--green);
+  --code-important: var(--orange);
+  --code-keyword: var(--fg);
+  --code-operator: var(--fg);
+  --code-property: var(--fg);
+  --code-punctuation: var(--fg);
+  --code-string: var(--fg);
+  --code-tag: var(--green);
+  --code-value: var(--fg);
+
+  /* Theme Elements */
+  img {
+    background-color: white;
+  }
+
+  .cm-s-obsidian span.cm-inline-code {
+    color: var(--light-orange);
+  }
+}
